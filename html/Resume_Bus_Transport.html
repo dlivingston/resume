@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume_Bus_Transport.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+<link rel="stylesheet" href="file:///Users/donlivingston/Projects/resume/DL_MD_Styles.css" type="text/css">
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="img-style%22max-width-40px-vertical-align-middle%22-width%2240%22-height%2240%22-src%22iconsdl-logo-black-transpng%22-alt%22dl-logo%22--donald-livingston"><img style="max-width: 40px; vertical-align: middle;" width="40" height="40" src="../icons/DL-logo-black-trans.png" alt="DL Logo" /> Donald Livingston</h1>
+<h2 id="customer-service--transportation-professional">Customer Service &amp; Transportation Professional</h2>
+<p><em>Salt Lake City, UT, USA <img style="max-width: 12px; vertical-align: middle; margin: 0 0.25rem 0 0.5rem;" width="12" height="12" src="../icons/email.svg" alt="Email: " /> donlivingston@gmail.com <img style="max-width: 12px; vertical-align: middle; margin: 0 0.25rem 0 0.5rem;" width="12" height="12" src="../icons/phone.svg" alt="Phone: " /> 801-971-2482</em></p>
+<p>Customer-focused professional with 12+ years of experience in high-responsibility, public-facing roles emphasizing <strong>safety, communication, reliability, and problem resolution</strong>. Former <strong>School Bus Driver</strong> with a <strong>Class B Commercial Driver’s License</strong>, experienced in operating large passenger vehicles, performing pre-trip inspections, and maintaining calm, professional interactions with riders of all ages. Known for punctuality, clear communication, and adherence to operating procedures and safety regulations.</p>
+<h2 id="certifications--licenses">CERTIFICATIONS &amp; LICENSES</h2>
+<ul>
+<li><strong>Commercial Driver’s License (CDL) – Class B</strong></li>
+<li>Passenger transportation experience</li>
+<li>Clean driving record</li>
+<li>Willing and able to obtain DOT Medical Card and required endorsements</li>
+</ul>
+<h2 id="core-competencies">CORE COMPETENCIES</h2>
+<div class="core-competencies">
+<p><strong>Safety &amp; Operations:</strong>  Pre-Trip &amp; Post-Trip Inspections, Defensive Driving, Incident Reporting, Route Adherence, Equipment Awareness, Regulatory Compliance</p>
+<p><strong>Customer Service &amp; Communication:</strong>  Public Interaction, Conflict De-Escalation, Clear Verbal Communication, Radio &amp; Dispatch Communication, Fare &amp; Policy Assistance, Professional Demeanor</p>
+<p><strong>Reliability &amp; Work Ethic:</strong>  Punctuality, Shift Readiness, Schedule Adherence, Independent Decision-Making, Predictable Attendance</p>
+<p><strong>Problem Solving:</strong>  Calm Response Under Pressure, Situational Awareness, Following Operating Procedures, Accurate Documentation</p>
+</div>
+<h2 id="experience">EXPERIENCE</h2>
+<div class="experience">
+<h4 id="school-bus-driver-%E2%80%93-eagle-wolfington-img-style%22max-width-12px-vertical-align-middle-margin-0-025rem-0-0375rem%22-width%2212%22-height%2212%22-src%22iconslocationsvg%22-alt%22location-%22--exton-pa">School Bus Driver – Eagle Wolfington <img style="max-width: 12px; vertical-align: middle; margin: 0 0.25rem  0 0.375rem" width="12" height="12" src="../icons/location.svg" alt="Location: " /> <em>Exton, PA</em></h4>
+<ul>
+<li>Operated full-size school buses transporting students safely and on schedule</li>
+<li>Conducted daily pre-trip and post-trip vehicle inspections to ensure operational safety</li>
+<li>Maintained control and professionalism in dynamic traffic and weather conditions</li>
+<li>Communicated effectively with dispatch, school staff, and parents as needed</li>
+<li>Followed all safety procedures, traffic laws, and company operating guidelines</li>
+<li>Maintained a clean driving record and consistent attendance</li>
+</ul>
+<hr>
+<h4 id="software-support-specialist---wasatch-computer-technology-img-style%22max-width-12px-vertical-align-middle-margin-0-025rem-0-0375rem%22-width%2212%22-height%2212%22-src%22iconslocationsvg%22-alt%22location-%22--salt-lake-city-ut">Software Support Specialist - Wasatch Computer Technology <img style="max-width: 12px; vertical-align: middle; margin: 0 0.25rem  0 0.375rem" width="12" height="12" src="../icons/location.svg" alt="Location: " /> <em>Salt Lake City, UT</em></h4>
+<ul>
+<li>Provided high-volume customer support in time-sensitive environments</li>
+<li>Followed documented procedures and escalation protocols precisely</li>
+<li>Communicated clearly with customers to resolve issues calmly and efficiently</li>
+<li>Documented incidents accurately and consistently</li>
+</ul>
+<hr>
+<h4 id="customer-support-representative---convergys-img-style%22max-width-12px-vertical-align-middle-margin-0-025rem-0-0375rem%22-width%2212%22-height%2212%22-src%22iconslocationsvg%22-alt%22location-%22--murray-ut">Customer Support Representative - Convergys <img style="max-width: 12px; vertical-align: middle; margin: 0 0.25rem  0 0.375rem" width="12" height="12" src="../icons/location.svg" alt="Location: " /> <em>Murray, UT</em></h4>
+<ul>
+<li>Managed 40+ customer interactions per day while maintaining service quality</li>
+<li>Resolved customer concerns using structured troubleshooting and clear communication</li>
+<li>Maintained punctuality and adherence to scheduled shifts in a regulated environment</li>
+</ul>
+<hr>
+<h4 id="additional-customer-service-roles-img-style%22max-width-12px-vertical-align-middle-margin-0-025rem-0-0375rem%22-width%2212%22-height%2212%22-src%22iconslocationsvg%22-alt%22location-%22--american-express-%E2%80%A2-zions-bank-%E2%80%A2-marriott-reservations">Additional Customer Service Roles <img style="max-width: 12px; vertical-align: middle; margin: 0 0.25rem  0 0.375rem" width="12" height="12" src="../icons/location.svg" alt="Location: " />  <em>American Express • Zions Bank • Marriott Reservations</em></h4>
+<ul>
+<li>Trusted with sensitive information and customer interactions</li>
+<li>Maintained professionalism, confidentiality, and policy compliance</li>
+<li>Built a consistent track record of reliability and customer satisfaction</li>
+</ul>
+<hr>
+</div>
+<h2 id="education">EDUCATION</h2>
+<h3 id="neumont-college-of-computer-science">Neumont College of Computer Science</h3>
+<p>Bachelor of Science (BS), Computer Science</p>
+<hr>
+<h2 id="additional-information">ADDITIONAL INFORMATION</h2>
+<ul>
+<li>Familiar with working scheduled shifts and meeting strict attendance requirements</li>
+<li>Comfortable with prolonged sitting, standing, and physical job demands</li>
+<li>Strong situational awareness and attention to detail</li>
+<li>Community-minded and service-oriented</li>
+</ul>
+
+</body>
+</html>
